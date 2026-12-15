@@ -107,7 +107,8 @@ details p{color:var(--muted);margin:10px 0 0}
 footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
 .footer-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  .brevo-embed{width:100%;display:flex;justify-content:center;overflow:hidden}
- .brevo-embed iframe{width:540px;max-width:100%;min-height:305px;border:0;display:block;margin:0 auto}
+ .brevo-embed iframe{width:540px;max-width:100%;height:520px;border:0;display:block;margin:0 auto}
+ @media(max-width:600px){.brevo-embed iframe{height:680px}}
  .social-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
  .social-links a{color:#dbe7e8;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){
