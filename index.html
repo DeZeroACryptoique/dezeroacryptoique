@@ -133,6 +133,22 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  .form{flex-direction:column}
  .form button{width:100%}
 }
+ .nav-guide{display:none}
+@media(max-width:850px){.nav-guide{display:inline-flex}}
+@media(max-width:600px){
+ .logo{font-size:13px;line-height:1.2}
+ .logo span{display:block}
+ .nav-links{gap:8px}
+ .nav .btn{padding:10px 12px;font-size:13px;white-space:nowrap;box-shadow:none}
+ .method-cards{grid-template-columns:1fr;gap:12px;margin-top:30px}
+ .method-card{display:grid;grid-template-columns:38px 1fr;column-gap:16px;padding:20px}
+ .method-icon{grid-row:1 / span 2;margin:0}
+ .method-card h3{margin:4px 0 6px}
+}
+@media(max-width:380px){
+ .logo{font-size:12px}
+ .nav .btn{padding:9px 9px;font-size:12px}
+}
 </style>
 </head>
 <body>
@@ -144,6 +160,7 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
    <a href="#methode">La méthode</a>
    <a href="#aperçu">Aperçu</a>
    <a href="#gratuit">Guide gratuit</a>
+   <a class="btn btn-outline nav-guide" href="#gratuit">Guide gratuit</a>
    <a class="btn btn-gold" href="#offre">Voir l'ebook</a>
   </div>
  </div>
@@ -344,7 +361,6 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
   <div>© 2026 De Zéro à Cryptoïque — Veli Sahanoglu</div>
   <div class="social-links" aria-label="Réseaux sociaux">
    <span>Suivre :</span>
-   <a href="https://www.tiktok.com/@veli.crypto" target="_blank" rel="noopener">TikTok</a>
    <a href="https://www.instagram.com/veli.crypto/" target="_blank" rel="noopener">Instagram</a>
    <a href="https://www.youtube.com/channel/UC_2c5LcXb_bCKLYmi1PEw6g" target="_blank" rel="noopener">YouTube</a>
   </div>
