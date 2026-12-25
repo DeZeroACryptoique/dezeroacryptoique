@@ -156,6 +156,18 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  #offre{padding-top:56px;scroll-margin-top:68px}
 }
 .hero-cover img,.free-cover,.offer-cover{height:auto}
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.about-photo img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 25px 60px rgba(10,39,45,.18)}
+.about-text{font-size:18px;max-width:640px}
+.about-text p{margin:0 0 15px}
+.about-link{display:inline-block;margin-top:8px;font-weight:850;color:var(--navy);border-bottom:2px solid var(--gold);padding-bottom:2px}
+@media(max-width:850px){
+ .about{padding:56px 0}
+ .about-grid{grid-template-columns:1fr;gap:28px}
+ .about-photo img{max-width:420px;margin:0 auto}
+ .about-text{font-size:17px}
+}
 </style>
 </head>
 <body>
@@ -268,7 +280,7 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
    <div class="method-card">
     <div class="method-icon">04</div>
     <h3>Une expérience personnelle</h3>
-    <p>L'auteur utilise aussi son propre parcours et ses erreurs pour donner du contexte aux décisions et aux pièges rencontrés en investissant.</p>
+    <p>Je m'appuie aussi sur mon parcours et mes erreurs, pour montrer les pièges que j'ai rencontrés en investissant.</p>
    </div>
   </div>
 
@@ -278,6 +290,25 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
     <strong>Comprendre une notion, c'est pouvoir la reconnaître lorsqu'elle apparaît réellement sur le marché.</strong>
     <p>Le livre ne cherche donc pas seulement à vous faire mémoriser des définitions. Il cherche à vous donner des repères pour les utiliser.</p>
    </div>
+  </div>
+ </div>
+</section>
+
+<section class="section about" id="veli">
+ <div class="container about-grid">
+  <div class="about-photo"><img width="900" height="900" src="veli.jpg" alt="Veli, auteur de De Zéro à Cryptoïque, avec une pile de livres dans les mains"></div>
+  <div>
+   <div class="eyebrow">Qui je suis</div>
+   <h2>Moi, c'est Veli.</h2>
+   <div class="about-text">
+    <p>J'ai 24 ans, je suis ingénieur de production dans l'industrie, et j'ai quitté la France pour mon métier.</p>
+    <p>Pendant mes études, j'ai toujours bossé à côté&nbsp;: livreur Uber Eats, métallier sur les chantiers, opérateur en usine. Et je me suis toujours éduqué à travers les livres&nbsp;: une cinquantaine à ce jour, sur des sujets très différents. L'un d'eux me passionnait&nbsp;: l'éducation financière.</p>
+    <p>C'est comme ça que je suis arrivé à la crypto, en 2022, à 19 ans, avec ce que j'avais&nbsp;: 10&nbsp;€, 20&nbsp;€ de temps en temps. J'achetais à l'aveugle, sur les conseils des autres. J'ai gagné une belle somme. <strong>Et je n'ai rien gardé.</strong></p>
+    <p>J'ai pris des murs. J'ai sué, j'ai saigné, j'ai pleuré. On essaie de se former sur les réseaux sociaux, mais <strong>on se retrouve vite seul.</strong> Il me manquait une méthode et la maîtrise de mes émotions, et ça, les réseaux ne me l'ont pas appris.</p>
+    <p>Alors j'ai tout repris de zéro. J'ai analysé mes erreurs, j'ai appris, et de tout ce que j'ai vécu, j'ai tiré la méthode que j'applique moi-même aujourd'hui. <strong>C'est ce livre.</strong></p>
+    <p>Un livre ne s'applique pas à la lettre&nbsp;: en tant que lecteur, vous l'adaptez à votre vie et à vos objectifs. Si les vôtres ressemblent aux miens, vous pouvez reprendre ma méthode telle quelle. Sinon, vous aurez les compétences <strong>pour écrire la vôtre.</strong></p>
+   </div>
+   <a class="about-link" href="https://www.instagram.com/veli.crypto/" target="_blank" rel="noopener">Me suivre sur Instagram : @veli.crypto</a>
   </div>
  </div>
 </section>
@@ -322,21 +353,6 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
     <a class="btn btn-gold" style="width:100%" href="https://dezero.gumroad.com/l/zqomik" target="_blank" rel="noopener">Acheter l'ebook</a>
     <div class="form-note">Paiement sécurisé et accès immédiat au PDF.</div>
    </div>
-  </div>
- </div>
-</section>
-
-<section class="section author">
- <div class="container author-grid">
-  <div>
-   <div class="eyebrow">À propos de l'auteur</div>
-   <h2>Une approche construite pour comprendre avant d'investir.</h2>
-   <p class="lead">Dans l'ebook, Veli Sahanoglu explique avoir commencé en 2022 avec peu de connaissances sur les cryptomonnaies, en parallèle de ses études d'ingénieur, puis avoir cherché à vulgariser les notions qu'il aurait aimé avoir au départ.</p>
-  </div>
-  <div class="author-card">
-   <strong style="font-size:22px">Veli Sahanoglu</strong>
-   <p style="color:var(--muted)">Ingénieur de formation et auteur de <i>De Zéro à Cryptoïque</i>.</p>
-   <p style="margin-bottom:0">Une approche pédagogique centrée sur la compréhension, l'analyse et l'autonomie — sans promesse de richesse rapide.</p>
   </div>
  </div>
 </section>
