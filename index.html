@@ -168,6 +168,23 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  .about-photo img{max-width:420px;margin:0 auto}
  .about-text{font-size:17px}
 }
+.about-toggle{display:none}
+@media(max-width:850px){
+ .hero{padding:32px 0 44px}
+ .hero-grid{gap:26px}
+ .hero-cover img{width:170px}
+ .hero-tag,.trust{display:none}
+ .section{padding:56px 0}
+ .about-photo img{max-width:250px}
+ .repli .about-more{display:none}
+ .repli .about-toggle{display:block;width:100%;margin:4px 0 14px;padding:14px 18px;border:1.5px solid var(--navy);border-radius:12px;background:transparent;color:var(--navy);font:inherit;font-weight:850;cursor:pointer}
+ .offer-cover{width:190px}
+ .benefits{gap:0;margin-top:22px}
+ .benefit{border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:14px 0}
+ .benefit h3{display:none}
+ .benefit p{margin-top:3px}
+ .final{padding:60px 0}
+}
 </style>
 </head>
 <body>
@@ -176,9 +193,9 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  <div class="container nav-in">
   <div class="logo">DE ZÉRO À <span>CRYPTOÏQUE</span></div>
   <div class="nav-links">
-   <a href="#methode">La méthode</a>
-   <a href="#aperçu">Aperçu</a>
+   <a href="#veli">Qui je suis</a>
    <a href="#gratuit">Guide gratuit</a>
+   <a href="#methode">Le parcours</a>
    <a class="btn btn-outline nav-guide" href="#gratuit">Guide gratuit</a>
    <a class="btn btn-gold" href="#offre">Voir l'ebook</a>
   </div>
@@ -212,88 +229,6 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  </div>
 </div>
 
-<section class="section white">
- <div class="container problem">
-  <div>
-   <div class="eyebrow">Le vrai problème</div>
-   <h2>Le plus difficile n'est pas d'acheter une crypto.</h2>
-   <p class="lead">Créer un compte et cliquer sur « Acheter » prend quelques minutes. La difficulté commence avant.</p>
-   <div class="questions">
-    <div class="question">Quelle crypto choisir ?</div>
-    <div class="question">À quoi sert réellement le projet ?</div>
-    <div class="question">Le token a-t-il une vraie utilité ?</div>
-    <div class="question">Sa valorisation est-elle cohérente ?</div>
-    <div class="question">Pourquoi tout le monde en parle maintenant ?</div>
-    <div class="question">Comment éviter de décider sous l'effet du FOMO ?</div>
-   </div>
-  </div>
-  <div class="quote-box">
-   <div class="eyebrow">L'idée centrale</div>
-   <div class="big">Vous n'avez pas besoin de trouver la prochaine crypto x100.</div>
-   <p>Vous avez besoin d'apprendre à regarder un projet autrement que par son prix.</p>
-   <p>Le guide gratuit pose cette logique : comprendre l'utilité, l'adoption, l'équipe, les tokenomics, la market cap et les narratifs avant de considérer un investissement.</p>
-   <div class="mini">L'objectif : développer votre propre grille de lecture.</div>
-  </div>
- </div>
-</section>
-
-<section class="section" id="methode">
- <div class="container">
-  <div class="eyebrow">Le parcours</div>
-  <h2>Tout le parcours, du fonctionnement d'une crypto à la protection de vos actifs.</h2>
-  <p class="lead">Un seul ouvrage pour construire progressivement vos connaissances et relier les différentes pièces du puzzle.</p>
-  <div class="benefits">
-   <div class="benefit"><div class="num">01 — COMPRENDRE</div><h3>Les bases</h3><p>Marchés financiers, blockchain, transactions, propriété des fonds et fonctionnement des tokens.</p></div>
-   <div class="benefit"><div class="num">02 — INVESTIR</div><h3>Les outils</h3><p>Plateformes d'échange, applications et différents formats d'investissement.</p></div>
-   <div class="benefit"><div class="num">03 — ANALYSER</div><h3>Les projets</h3><p>Utilité, adoption, équipe, tokenomics, market cap et narratifs.</p></div>
-   <div class="benefit"><div class="num">04 — LIRE</div><h3>Le marché</h3><p>Phases de marché, graphique, supports, résistances, configurations et bougies.</p></div>
-   <div class="benefit"><div class="num">05 — DÉCIDER</div><h3>La psychologie</h3><p>FOMO, erreurs, émotions et capacité à respecter sa propre analyse.</p></div>
-   <div class="benefit"><div class="num">06 — PROTÉGER</div><h3>Ses actifs</h3><p>Cybersécurité et utilisation des wallets pour sécuriser son portefeuille.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="section preview" id="aperçu">
- <div class="container">
-  <div style="max-width:820px">
-   <div class="eyebrow">La pédagogie</div>
-   <h2>Une notion n'est pas juste définie. Elle est mise en contexte.</h2>
-   <p style="font-size:19px;color:#d1dfe1">L'idée est simple : ne pas vous noyer dans la théorie. Les concepts sont expliqués, illustrés et replacés dans des situations concrètes pour vous aider à comprendre ce qu'ils signifient réellement.</p>
-  </div>
-
-  <div class="method-cards">
-   <div class="method-card">
-    <div class="method-icon">01</div>
-    <h3>Une explication claire</h3>
-    <p>Le concept est d'abord expliqué avec des mots accessibles, sans partir du principe que vous connaissez déjà le jargon crypto.</p>
-   </div>
-   <div class="method-card">
-    <div class="method-icon">02</div>
-    <h3>Un exemple concret</h3>
-    <p>Les notions sont régulièrement accompagnées d'exemples chiffrés ou de situations concrètes pour passer de la théorie à la pratique.</p>
-   </div>
-   <div class="method-card">
-    <div class="method-icon">03</div>
-    <h3>Une illustration</h3>
-    <p>Graphiques, figures et schémas permettent de visualiser les mécanismes plutôt que de simplement les lire.</p>
-   </div>
-   <div class="method-card">
-    <div class="method-icon">04</div>
-    <h3>Une expérience personnelle</h3>
-    <p>Je m'appuie aussi sur mon parcours et mes erreurs, pour montrer les pièges que j'ai rencontrés en investissant.</p>
-   </div>
-  </div>
-
-  <div class="method-quote">
-   <span>«</span>
-   <div>
-    <strong>Comprendre une notion, c'est pouvoir la reconnaître lorsqu'elle apparaît réellement sur le marché.</strong>
-    <p>Le livre ne cherche donc pas seulement à vous faire mémoriser des définitions. Il cherche à vous donner des repères pour les utiliser.</p>
-   </div>
-  </div>
- </div>
-</section>
-
 <section class="section about" id="veli">
  <div class="container about-grid">
   <div class="about-photo"><img width="900" height="900" src="veli.jpg" alt="Veli, auteur de De Zéro à Cryptoïque, avec une pile de livres dans les mains"></div>
@@ -304,14 +239,21 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
     <p>J'ai 24 ans, je suis ingénieur de production dans l'industrie, et j'ai quitté la France pour mon métier.</p>
     <p>Pendant mes études, j'ai toujours bossé à côté&nbsp;: livreur Uber Eats, métallier sur les chantiers, opérateur en usine. Et je me suis toujours éduqué à travers les livres&nbsp;: une cinquantaine à ce jour, sur des sujets très différents. L'un d'eux me passionnait&nbsp;: l'éducation financière.</p>
     <p>C'est comme ça que je suis arrivé à la crypto, en 2022, à 19 ans, avec ce que j'avais&nbsp;: 10&nbsp;€, 20&nbsp;€ de temps en temps. J'achetais à l'aveugle, sur les conseils des autres. J'ai gagné une belle somme. <strong>Et je n'ai rien gardé.</strong></p>
+    <div class="about-more" id="suite">
     <p>En essayant de me former sur les réseaux sociaux, <strong>je me suis vite retrouvé seul</strong>, à prendre des murs. Pas de méthode, aucune gestion de mes émotions. J'y ai laissé de la sueur, du sang et des larmes.</p>
     <p>Alors, sans ego, j'ai tout repris de zéro. J'ai analysé mes erreurs, et j'en ai tiré ma méthode, celle que j'applique encore aujourd'hui. <strong>C'est ce livre.</strong></p>
     <p>À vous de l'adapter à votre vie et à vos objectifs si besoin&nbsp;: dans tous les cas, vous aurez les compétences <strong>pour écrire votre propre méthode.</strong></p>
+    </div>
+    <button type="button" class="about-toggle" aria-expanded="false" aria-controls="suite">Lire la suite de mon histoire</button>
    </div>
    <a class="about-link" href="https://www.instagram.com/veli.crypto/" target="_blank" rel="noopener">Me suivre sur Instagram : @veli.crypto</a>
   </div>
  </div>
 </section>
+<script>
+(function(){var a=document.getElementById('veli'),b=a.querySelector('.about-toggle');a.classList.add('repli');
+b.addEventListener('click',function(){a.classList.remove('repli');b.setAttribute('aria-expanded','true')})})();
+</script>
 
 <section class="section free" id="gratuit">
  <div class="container free-grid">
@@ -357,11 +299,28 @@ footer{background:#09252b;color:#a8b9bc;padding:26px 0;font-size:12px}
  </div>
 </section>
 
+<section class="section white" id="methode">
+ <div class="container">
+  <div class="eyebrow">Pour aller plus loin</div>
+  <h2>Le plus difficile n'est pas d'acheter une crypto.</h2>
+  <p class="lead">Ça, tout le monde peut le faire en quelques minutes. Le plus difficile, c'est de comprendre ce que vous achetez. Voici le parcours du livre, étape par étape.</p>
+  <div class="benefits">
+   <div class="benefit"><div class="num">01 — COMPRENDRE</div><h3>Les bases</h3><p>Marchés financiers, blockchain, transactions, propriété des fonds et fonctionnement des tokens.</p></div>
+   <div class="benefit"><div class="num">02 — INVESTIR</div><h3>Les outils</h3><p>Plateformes d'échange, applications et différents formats d'investissement.</p></div>
+   <div class="benefit"><div class="num">03 — ANALYSER</div><h3>Les projets</h3><p>Utilité, adoption, équipe, tokenomics, market cap et narratifs.</p></div>
+   <div class="benefit"><div class="num">04 — LIRE</div><h3>Le marché</h3><p>Phases de marché, graphique, supports, résistances, configurations et bougies.</p></div>
+   <div class="benefit"><div class="num">05 — DÉCIDER</div><h3>La psychologie</h3><p>FOMO, erreurs, émotions et capacité à respecter sa propre analyse.</p></div>
+   <div class="benefit"><div class="num">06 — PROTÉGER</div><h3>Ses actifs</h3><p>Cybersécurité et utilisation des wallets pour sécuriser son portefeuille.</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="section">
  <div class="container">
   <div class="eyebrow">Questions fréquentes</div>
   <h2>FAQ</h2>
   <div class="faq">
+   <details><summary>Comment les notions sont-elles expliquées ?</summary><p>Avec des mots simples, sans supposer que vous connaissez déjà le jargon. Puis avec des exemples chiffrés, des schémas, et les erreurs que j'ai faites moi-même en investissant.</p></details>
    <details><summary>Est-ce adapté aux débutants ?</summary><p>Oui. L'ebook vise à rendre les notions accessibles aux lecteurs débutants comme aux lecteurs déjà initiés.</p></details>
    <details><summary>Est-ce que l'ebook donne des cryptomonnaies à acheter ?</summary><p>Non. L'approche consiste à apprendre à analyser les projets plutôt qu'à fournir une liste de cryptomonnaies à acheter.</p></details>
    <details><summary>Est-ce un conseil en investissement ?</summary><p>Non. Le contenu est fourni à titre éducatif et informatif et ne constitue pas un conseil en investissement personnalisé.</p></details>
